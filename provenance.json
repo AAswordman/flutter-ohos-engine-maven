@@ -4,6 +4,32 @@
   "coordinate": "1.0.0-42d3d75a-operit.13",
   "artifacts": [
     {
+      "artifact": "flutter_embedding_debug",
+      "source_sha256": "3650b0a4a513cfbdcabcdcf1e0747daa952cc1f0004b071013264537a8005c12",
+      "output_sha256": "8abe166ecf42d1ba779b460c772e609b0a96f63c0cf76f69d2133e28683b95e0",
+      "replaced": [
+        "io/flutter/plugin/platform/PlatformViewsController2.class",
+        "io/flutter/plugin/platform/PlatformViewsController.class",
+        "io/flutter/plugin/platform/PlatformViewsController2$1.class",
+        "io/flutter/plugin/platform/PlatformViewsController$1.class",
+        "io/flutter/embedding/engine/mutatorsstack/FlutterMutatorView$1.class",
+        "io/flutter/embedding/engine/mutatorsstack/FlutterMutatorView.class"
+      ]
+    },
+    {
+      "artifact": "flutter_embedding_profile",
+      "source_sha256": "871a9fea0a924844ee53222214d9881cdca694004197aca66c1a1afe5bbf5b06",
+      "output_sha256": "833f8072fea9d023c5b015ce418258d470491d4c4a779f4d4d42a8c151e8db76",
+      "replaced": [
+        "io/flutter/plugin/platform/PlatformViewsController2.class",
+        "io/flutter/plugin/platform/PlatformViewsController.class",
+        "io/flutter/plugin/platform/PlatformViewsController2$1.class",
+        "io/flutter/plugin/platform/PlatformViewsController$1.class",
+        "io/flutter/embedding/engine/mutatorsstack/FlutterMutatorView$1.class",
+        "io/flutter/embedding/engine/mutatorsstack/FlutterMutatorView.class"
+      ]
+    },
+    {
       "artifact": "flutter_embedding_release",
       "source_sha256": "b3250776f038dac1bd87d6818669a80fb0e43efd2025a93b0f0f24a02cb09c73",
       "output_sha256": "d32da1b45063b4bbb5607e57a81a4700da35468638b93ff0d922322bcd10a5a8",
