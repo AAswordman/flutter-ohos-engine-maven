@@ -1,0 +1,26 @@
+{
+  "source_commit": "dbcdcbbb37c78fb9861419ddbada2219c270b0e3",
+  "base_coordinate": "1.0.0-42d3d75a-operit.9.2",
+  "coordinate": "1.0.0-42d3d75a-operit.13",
+  "artifacts": [
+    {
+      "artifact": "flutter_embedding_release",
+      "source_sha256": "b3250776f038dac1bd87d6818669a80fb0e43efd2025a93b0f0f24a02cb09c73",
+      "output_sha256": "d32da1b45063b4bbb5607e57a81a4700da35468638b93ff0d922322bcd10a5a8",
+      "replaced": [
+        "io/flutter/plugin/platform/PlatformViewsController2.class",
+        "io/flutter/plugin/platform/PlatformViewsController.class",
+        "io/flutter/plugin/platform/PlatformViewsController2$1.class",
+        "io/flutter/plugin/platform/PlatformViewsController$1.class",
+        "io/flutter/embedding/engine/mutatorsstack/FlutterMutatorView$1.class",
+        "io/flutter/embedding/engine/mutatorsstack/FlutterMutatorView.class"
+      ]
+    },
+    {
+      "artifact": "arm64_v8a_release",
+      "source_sha256": "3988343cadce26aaae1f9fb03a54916d8f082c4b64238b13183986c85b41e513",
+      "output_sha256": "0dd6b395a271dc040154db633bf739c78301ed62626aafde61c6486354799485",
+      "replaced": []
+    }
+  ]
+}
