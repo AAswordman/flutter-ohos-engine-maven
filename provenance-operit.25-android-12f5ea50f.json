@@ -1,0 +1,128 @@
+{
+  "tag": "3.41.10-ohos-0.0.2-beta.operit.25",
+  "sourceCommit": "12f5ea50fd4f376e75df615946dfb08c7e84e5eb",
+  "version": "1.0.0-42d3d75a-operit.25-12f5ea50f",
+  "supportCommit": "4851684e1eb477c4d4b76bbada7fc66b2797742b",
+  "androidSourceHashes": {
+    "bin/internal/engine.ohos.har.version": "d501540552768e0002cbf24acdb23a9850f8f26c5cf59cd864f3ed60cffac4b3",
+    "engine/src/flutter/display_list/display_list.cc": "335ee1faed81e12072cf06cea375c80b81edb9d5201bbdb373d079e7f2dfa165",
+    "engine/src/flutter/display_list/display_list.h": "f4f1e76bacd81f66860a9ce55792794526e6cf30e4a48a6a6cb9518d5d6ecb5d",
+    "engine/src/flutter/display_list/display_list_unittests.cc": "0fcf42b4df3e69bc5b6f2e24c2c787fcb11e7c020b047332767e653a75a4e267",
+    "engine/src/flutter/impeller/renderer/backend/gles/buffer_bindings_gles.cc": "50dd7203e0470d7c715314153fec842ca68239cd07ef95c28a41c098fb02c838",
+    "engine/src/flutter/impeller/renderer/backend/gles/buffer_bindings_gles.h": "efa4d96a14eb5d33578dd9b95a34940c97cc1e9a0321a2b9bb734e5bde62b9d3",
+    "engine/src/flutter/impeller/renderer/backend/gles/device_buffer_gles.cc": "4a316a2c8732a9473a64bb9981b1be1a1e031da0203c599c4d433c7396d14e97",
+    "engine/src/flutter/impeller/renderer/backend/gles/device_buffer_gles.h": "62c683954f07e74d9c798357a1951032347cde97b08d0a3f482daa04a373b5d4",
+    "engine/src/flutter/impeller/renderer/backend/gles/device_buffer_gles_unittests.cc": "b44daa9e56642862f749c19dee66596517f1ab9ce2b803dca8306f9e811717e7",
+    "engine/src/flutter/impeller/renderer/backend/gles/render_pass_gles.cc": "bc53f90043d4804b3248a6c01dc0b84cf9b11dee98dc40748575e7237ae81b03",
+    "engine/src/flutter/impeller/renderer/backend/vulkan/swapchain/ahb/ahb_swapchain_impl_vk.cc": "a4f4bbc551ece8f4c8095e5295f583e0b30c34b0cfad625c31fda6f4968916e4",
+    "engine/src/flutter/impeller/toolkit/android/proc_table.h": "93e043ce67ca3aab6627377805147fcb3f04344a73bf36489326981754a1c312",
+    "engine/src/flutter/impeller/toolkit/android/surface_control_swapchain.cc": "1bec9d64b7551a7c1ab053ce9c96618ff8e431005c905d38ef461989cbcf1674",
+    "engine/src/flutter/impeller/toolkit/android/surface_control_swapchain.h": "3e8d3e6fe7aba089e76ae20b6532c0bfc20a3dfb5bc65f95b8d2473135a69365",
+    "engine/src/flutter/impeller/toolkit/android/surface_transaction.cc": "5a8b223c601b6bef3b2db5bbf97e0d1e277bc14dad82788b4bb1f397b4e335fd",
+    "engine/src/flutter/impeller/toolkit/android/surface_transaction.h": "e4cab3296bdcd096ff3077ecadc52b7dfade7d1b7bdad0eeaf85243bb1899bc5",
+    "engine/src/flutter/impeller/toolkit/android/toolkit_android_unittests.cc": "e14f1822bce869ad3fc272bd642719b2a9390eb18eec475a5accbbe312dfa130",
+    "engine/src/flutter/impeller/toolkit/egl/surface.cc": "97adf8a7a2b9d93b2e93f7a4b6a76c548b9d5345245ab3fdefb7a6dfc1d7b762",
+    "engine/src/flutter/impeller/toolkit/egl/surface.h": "bbd9021089ffcff6590e320db52087c6d83030827baae1e2d9c3fd9864527d73",
+    "engine/src/flutter/shell/gpu/gpu_surface_gl_impeller.cc": "7d65ac6ab52b910cab3c130d503c1019874129ec5a6b09fee900900d8a56c3b2",
+    "engine/src/flutter/shell/platform/android/BUILD.gn": "f8d874720ae0cefaae679b0848d8b9fc4db0e39bffb862e8c3d2660bbe051145",
+    "engine/src/flutter/shell/platform/android/android_context_dynamic_impeller.cc": "11661607a376854072c9159de9c7c0255ca04bfac154df507df4acdb78890e92",
+    "engine/src/flutter/shell/platform/android/android_context_gl_impeller.cc": "a5f92770c943369367fc98465ea93479821358064b0d4c5ba1ac072f7abbb107",
+    "engine/src/flutter/shell/platform/android/android_context_gl_impeller.h": "cebfbe4bbf3b57e57e98132d4ff59312e41ee205ffc41c8d3d5f0c539cb6cc54",
+    "engine/src/flutter/shell/platform/android/android_context_gl_impeller_unittests.cc": "fea91180d114d12a3cd043fea06e691eb1689a92134e40c68498d5b4d2a1259b",
+    "engine/src/flutter/shell/platform/android/android_egl_surface.cc": "f867426527dbb61aa1fba1e35caef2ede0104c881dede450b97e854289a1e598",
+    "engine/src/flutter/shell/platform/android/android_egl_surface.h": "4f6c9c5f5a728094e79d2fb2a2301691ff9ea489a3e527e1470de6ddff6842b0",
+    "engine/src/flutter/shell/platform/android/android_surface_gl_impeller.cc": "5ce8664e816a5f9d5f77b97f756af7d81c262a6608a809ff4cacce493c4d752d",
+    "engine/src/flutter/shell/platform/android/android_surface_gl_impeller.h": "81f6bba01b8f4d716350408a0fc15a2bd159a85216725e7dd78a53a30d7731c3",
+    "engine/src/flutter/shell/platform/android/android_surface_gl_skia.cc": "fbf88eaaab04a1746e3613e92729950d2dbcacfd1b9a33694add349318136d2b",
+    "engine/src/flutter/shell/platform/android/android_surface_gl_skia.h": "2a37f765f60e6d6a77865cb146ee53a04df407425b152aece25836211b5c89d0",
+    "engine/src/flutter/shell/platform/android/io/flutter/plugin/platform/PlatformViewsController2.java": "c6ebbb08ee562fc03f7bf6bdeee0b2bbb05ea34f11ed5be6a1df40db70bc28f3",
+    "engine/src/flutter/shell/platform/android/io/flutter/view/AccessibilityBridge.java": "d5e9a3eb2b7b82146224f7925283b9f5a10b68b05ba51f0a46784514b73e261e",
+    "engine/src/flutter/shell/platform/android/platform_view_android.cc": "be7f1a6def9c823a4e9c193d8ed194ceb2ac84773afdee821b2bb1a2d48e765e",
+    "engine/src/flutter/shell/platform/android/test/io/flutter/plugin/platform/PlatformViewsController2Test.java": "005c863eda3bd04d3694d17865a5db0f12b5b9685f389a21c19e872d98bc491d",
+    "engine/src/flutter/shell/platform/android/test/io/flutter/view/AccessibilityBridgeTest.java": "e7405a70ab62f02c4a63667dcf514081fddae38fc46191c51430cb89caa7c9b1",
+    "packages/flutter/lib/src/rendering/object.dart": "349aea45ff97fe93b1ea59634a984eaa4855630a0f4203e93fbbab912661ae05",
+    "packages/flutter/lib/src/widgets/single_child_scroll_view.dart": "06d351448704a67674af201c44264f314eed302f0136fa197bf5314cbcb4870b",
+    "packages/flutter/test/semantics/semantics_update_test.dart": "fc7473f08072f00187f1f53f0234747ee6c11aae2bdaddfba7757043493d328e",
+    "packages/flutter/test/widgets/scrollable_semantics_traversal_order_test.dart": "32c2275cc2488a824a0e9fdb4f4e99ed05fc942ca148e7ec632bc07cfb79127e",
+    "packages/flutter/test/widgets/semantics_incremental_geometry_test.dart": "8fb3e96ddea25db7ec5e25dab5aaf8a35a3f51059da0a4a5ead3e0ecea252ddc",
+    "packages/flutter/test/widgets/single_child_scroll_view_test.dart": "2e02116f70449146dacb6b8e7fbd4558a2731811d9ca59c171d5beedfa50ec84"
+  },
+  "testReports": [
+    "operit25-impeller-tests.xml",
+    "operit25-display-list-tests.xml"
+  ],
+  "deletedSourceFiles": [
+    "engine/src/flutter/shell/platform/android/ahb_swapchain_gl.cc",
+    "engine/src/flutter/shell/platform/android/ahb_swapchain_gl.h"
+  ],
+  "mavenSha256": {
+    "io/flutter/arm64_v8a_debug/1.0.0-42d3d75a-operit.25-12f5ea50f/arm64_v8a_debug-1.0.0-42d3d75a-operit.25-12f5ea50f.jar": "c13ce45294dca660df0e24f65f3e0b8791fb4f51cebb0b9e24cedbb687fa5216",
+    "io/flutter/arm64_v8a_debug/1.0.0-42d3d75a-operit.25-12f5ea50f/arm64_v8a_debug-1.0.0-42d3d75a-operit.25-12f5ea50f.pom": "ee04b469569de7eb228ef892dca0c53414b576977dad52ee3b6e31e6fe9b28f5",
+    "io/flutter/flutter_embedding_debug/1.0.0-42d3d75a-operit.25-12f5ea50f/flutter_embedding_debug-1.0.0-42d3d75a-operit.25-12f5ea50f.jar": "533ed624479f23a08e39443c85b6fa8bde9a2b1574731fd612ba22ee8072738a",
+    "io/flutter/flutter_embedding_debug/1.0.0-42d3d75a-operit.25-12f5ea50f/flutter_embedding_debug-1.0.0-42d3d75a-operit.25-12f5ea50f.pom": "798a64df85407f71cebd04b23d417211c2d2582dd4dc1a29276605cc6894c373",
+    "io/flutter/arm64_v8a_profile/1.0.0-42d3d75a-operit.25-12f5ea50f/arm64_v8a_profile-1.0.0-42d3d75a-operit.25-12f5ea50f.jar": "bcb26393cfc6179cb587fe5502deb37ad38612073f81194fea3bc61657f38a50",
+    "io/flutter/arm64_v8a_profile/1.0.0-42d3d75a-operit.25-12f5ea50f/arm64_v8a_profile-1.0.0-42d3d75a-operit.25-12f5ea50f.pom": "287bb4017631810e72b9d77d78bdb08db31a742a277bb9a736b1402609795f1a",
+    "io/flutter/flutter_embedding_profile/1.0.0-42d3d75a-operit.25-12f5ea50f/flutter_embedding_profile-1.0.0-42d3d75a-operit.25-12f5ea50f.jar": "dc826365376692936bfdc991a9ff4ef6928ae64bde1bd9b764451b2bc2608eb5",
+    "io/flutter/flutter_embedding_profile/1.0.0-42d3d75a-operit.25-12f5ea50f/flutter_embedding_profile-1.0.0-42d3d75a-operit.25-12f5ea50f.pom": "e843e209a6334ee7a3adbf549d96048ed6aceff66d3fd514a424db18f3eaafe5",
+    "io/flutter/arm64_v8a_release/1.0.0-42d3d75a-operit.25-12f5ea50f/arm64_v8a_release-1.0.0-42d3d75a-operit.25-12f5ea50f.jar": "3eeacbe0f30dbae8f9eb1c0b3bc02cdc57ad87fc2a28692ad0b7a780e0641b7e",
+    "io/flutter/arm64_v8a_release/1.0.0-42d3d75a-operit.25-12f5ea50f/arm64_v8a_release-1.0.0-42d3d75a-operit.25-12f5ea50f.pom": "58868fe84edf35ef9e8688e23b30c375264f5e3e4a80eeaaab258589ce54bd59",
+    "io/flutter/flutter_embedding_release/1.0.0-42d3d75a-operit.25-12f5ea50f/flutter_embedding_release-1.0.0-42d3d75a-operit.25-12f5ea50f.jar": "bd72b5ad69b320507f83117fc2618f1bbd72448b0d9fae61ab8e8081e9dd7ec2",
+    "io/flutter/flutter_embedding_release/1.0.0-42d3d75a-operit.25-12f5ea50f/flutter_embedding_release-1.0.0-42d3d75a-operit.25-12f5ea50f.pom": "1d7dd095fde0cb244dc91231e3fee6e7ced2d22af4b4ecf7c0bc368f6d6eb5ae"
+  },
+  "modes": [
+    {
+      "sourceCommit": "12f5ea50fd4f376e75df615946dfb08c7e84e5eb",
+      "engineRevision": "42d3d75a56efe1a2e9902f52dc8006099c45d937",
+      "mode": "debug",
+      "libflutterSha256": "21dd59beff0c06e1d2bf2f034f9054672f347e36bc1e419e094dfca514a8247a",
+      "files": {
+        "arm64_v8a_debug.jar": "c13ce45294dca660df0e24f65f3e0b8791fb4f51cebb0b9e24cedbb687fa5216",
+        "flutter_embedding_debug.jar": "533ed624479f23a08e39443c85b6fa8bde9a2b1574731fd612ba22ee8072738a",
+        "arm64_v8a_debug.pom": "3177e82f77dfd4d7443b257120a5100685ed5fbff43312fe271e40ceae8de646",
+        "flutter_embedding_debug.pom": "8f6ee54e5e81a3567cb5dfc6dd5337f488fac63802ea9e361133c1d42a1842a0"
+      }
+    },
+    {
+      "sourceCommit": "12f5ea50fd4f376e75df615946dfb08c7e84e5eb",
+      "engineRevision": "42d3d75a56efe1a2e9902f52dc8006099c45d937",
+      "mode": "profile",
+      "libflutterSha256": "8672ded4420edbfa870cdc5e2bf913ad61a6ea164c4edcd95926891bdfeb56cb",
+      "files": {
+        "arm64_v8a_profile.jar": "bcb26393cfc6179cb587fe5502deb37ad38612073f81194fea3bc61657f38a50",
+        "flutter_embedding_profile.jar": "dc826365376692936bfdc991a9ff4ef6928ae64bde1bd9b764451b2bc2608eb5",
+        "arm64_v8a_profile.pom": "848346848dcd8cecfc29baa9e2fd7c4821e07ff6d60c41cd801e4377b8c22645",
+        "flutter_embedding_profile.pom": "de0fdfd8237f07abeaedd58a939822578a9822924a04c8dc6de2c5e53919a928"
+      }
+    },
+    {
+      "sourceCommit": "12f5ea50fd4f376e75df615946dfb08c7e84e5eb",
+      "engineRevision": "42d3d75a56efe1a2e9902f52dc8006099c45d937",
+      "mode": "release",
+      "libflutterSha256": "e5172b80658ea978cafcc8e7648e935ec5728d54b0598e5074c02d17ad41d9da",
+      "files": {
+        "arm64_v8a_release.jar": "3eeacbe0f30dbae8f9eb1c0b3bc02cdc57ad87fc2a28692ad0b7a780e0641b7e",
+        "flutter_embedding_release.jar": "bd72b5ad69b320507f83117fc2618f1bbd72448b0d9fae61ab8e8081e9dd7ec2",
+        "arm64_v8a_release.pom": "8cd22023df0afa18aa3c60355810780f565a03381ce615c16364e88c0da64bb8",
+        "flutter_embedding_release.pom": "441b04c24edc21481ac1fa7276079fe377c17697bf1581aebdabb06ce47c967f"
+      }
+    }
+  ],
+  "testResults": {
+    "operit25-impeller-tests.xml": {
+      "tests": 38,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 12,
+      "sha256": "7357f78efdd951a6b2c68a364b9bb92575a9b0001421bcff4440a57323bd377b"
+    },
+    "operit25-display-list-tests.xml": {
+      "tests": 1,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "sha256": "136642a1bb2d2ee75076c58fedfe5d585dc61ae875d150d1c80aef32fb3ec9d6",
+      "origin": "Verified CNB successful stage stdout; XML reconstructed from log",
+      "cnbBuild": "cnb-evr-1ka9atl7d"
+    }
+  }
+}
